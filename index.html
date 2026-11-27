@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Muslim Model High School – Smart School Assistant Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- School emblem (re-used everywhere) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="mm-logo" viewBox="0 0 120 108">
+      <g class="laurel">
+        <path d="M34 98 C12 82 8 50 24 24" fill="none" stroke="#d4a93c" stroke-width="2.2" stroke-linecap="round"/>
+        <g fill="#d4a93c">
+      <ellipse cx="29.1" cy="93.9" rx="6.1" ry="2.6" transform="rotate(-188 29.1 93.9) translate(4.9 0)"/>
+      <ellipse cx="29.1" cy="93.9" rx="6.1" ry="2.6" transform="rotate(-84 29.1 93.9) translate(4.9 0)"/>
+      <ellipse cx="23.0" cy="86.7" rx="5.9" ry="2.6" transform="rotate(-176 23.0 86.7) translate(4.7 0)"/>
+      <ellipse cx="23.0" cy="86.7" rx="5.9" ry="2.6" transform="rotate(-72 23.0 86.7) translate(4.7 0)"/>
+      <ellipse cx="18.5" cy="78.4" rx="5.8" ry="2.6" transform="rotate(-165 18.5 78.4) translate(4.6 0)"/>
+      <ellipse cx="18.5" cy="78.4" rx="5.8" ry="2.6" transform="rotate(-61 18.5 78.4) translate(4.6 0)"/>
+      <ellipse cx="15.6" cy="69.5" rx="5.6" ry="2.6" transform="rotate(-155 15.6 69.5) translate(4.5 0)"/>
+      <ellipse cx="15.6" cy="69.5" rx="5.6" ry="2.6" transform="rotate(-51 15.6 69.5) translate(4.5 0)"/>
+      <ellipse cx="14.3" cy="59.9" rx="5.4" ry="2.6" transform="rotate(-145 14.3 59.9) translate(4.3 0)"/>
+      <ellipse cx="14.3" cy="59.9" rx="5.4" ry="2.6" transform="rotate(-41 14.3 59.9) translate(4.3 0)"/>
+      <ellipse cx="14.7" cy="50.1" rx="5.2" ry="2.6" transform="rotate(-135 14.7 50.1) translate(4.2 0)"/>
+      <ellipse cx="14.7" cy="50.1" rx="5.2" ry="2.6" transform="rotate(-31 14.7 50.1) translate(4.2 0)"/>
+      <ellipse cx="16.8" cy="40.1" rx="5.1" ry="2.6" transform="rotate(-126 16.8 40.1) translate(4.1 0)"/>
+      <ellipse cx="16.8" cy="40.1" rx="5.1" ry="2.6" transform="rotate(-22 16.8 40.1) translate(4.1 0)"/>
+      <ellipse cx="20.5" cy="30.3" rx="4.9" ry="2.6" transform="rotate(-116 20.5 30.3) translate(3.9 0)"/>
+      <ellipse cx="20.5" cy="30.3" rx="4.9" ry="2.6" transform="rotate(-12 20.5 30.3) translate(3.9 0)"/>
+        </g>
+      </g>
+      <g class="laurel" transform="translate(120 0) scale(-1 1)">
+        <path d="M34 98 C12 82 8 50 24 24" fill="none" stroke="#d4a93c" stroke-width="2.2" stroke-linecap="round"/>
+        <g fill="#d4a93c">
+      <ellipse cx="29.1" cy="93.9" rx="6.1" ry="2.6" transform="rotate(-188 29.1 93.9) translate(4.9 0)"/>
+      <ellipse cx="29.1" cy="93.9" rx="6.1" ry="2.6" transform="rotate(-84 29.1 93.9) translate(4.9 0)"/>
+      <ellipse cx="23.0" cy="86.7" rx="5.9" ry="2.6" transform="rotate(-176 23.0 86.7) translate(4.7 0)"/>
+      <ellipse cx="23.0" cy="86.7" rx="5.9" ry="2.6" transform="rotate(-72 23.0 86.7) translate(4.7 0)"/>
+      <ellipse cx="18.5" cy="78.4" rx="5.8" ry="2.6" transform="rotate(-165 18.5 78.4) translate(4.6 0)"/>
+      <ellipse cx="18.5" cy="78.4" rx="5.8" ry="2.6" transform="rotate(-61 18.5 78.4) translate(4.6 0)"/>
+      <ellipse cx="15.6" cy="69.5" rx="5.6" ry="2.6" transform="rotate(-155 15.6 69.5) translate(4.5 0)"/>
+      <ellipse cx="15.6" cy="69.5" rx="5.6" ry="2.6" transform="rotate(-51 15.6 69.5) translate(4.5 0)"/>
+      <ellipse cx="14.3" cy="59.9" rx="5.4" ry="2.6" transform="rotate(-145 14.3 59.9) translate(4.3 0)"/>
+      <ellipse cx="14.3" cy="59.9" rx="5.4" ry="2.6" transform="rotate(-41 14.3 59.9) translate(4.3 0)"/>
+      <ellipse cx="14.7" cy="50.1" rx="5.2" ry="2.6" transform="rotate(-135 14.7 50.1) translate(4.2 0)"/>
+      <ellipse cx="14.7" cy="50.1" rx="5.2" ry="2.6" transform="rotate(-31 14.7 50.1) translate(4.2 0)"/>
+      <ellipse cx="16.8" cy="40.1" rx="5.1" ry="2.6" transform="rotate(-126 16.8 40.1) translate(4.1 0)"/>
+      <ellipse cx="16.8" cy="40.1" rx="5.1" ry="2.6" transform="rotate(-22 16.8 40.1) translate(4.1 0)"/>
+      <ellipse cx="20.5" cy="30.3" rx="4.9" ry="2.6" transform="rotate(-116 20.5 30.3) translate(3.9 0)"/>
+      <ellipse cx="20.5" cy="30.3" rx="4.9" ry="2.6" transform="rotate(-12 20.5 30.3) translate(3.9 0)"/>
+        </g>
+      </g>
+      <!-- open book -->
+      <path d="M60 52 C52 47 42 45 34 46 L34 84 C42 83 52 85 60 90 Z" fill="#0b2a6f"/>
+      <path d="M60 52 C68 47 78 45 86 46 L86 84 C78 83 68 85 60 90 Z" fill="#0b2a6f"/>
+      <g stroke="#fff" stroke-width="1.5" stroke-linecap="round" fill="none" opacity=".92">
+        <path d="M39 54 C45 53 51 54 56 57"/><path d="M39 61 C45 60 51 61 56 64"/><path d="M39 68 C45 67 51 68 56 71"/><path d="M39 75 C45 74 51 75 56 78"/>
+        <path d="M81 54 C75 53 69 54 64 57"/><path d="M81 61 C75 60 69 61 64 64"/><path d="M81 68 C75 67 69 68 64 71"/><path d="M81 75 C75 74 69 75 64 78"/>
+      </g>
+      <path d="M58.5 52 L58.5 90 M61.5 52 L61.5 90" stroke="#fff" stroke-width="1.2" opacity=".9"/>
+      <!-- graduation cap -->
+      <path d="M60 12 L90 25 L60 38 L30 25 Z" fill="#0b2a6f"/>
+      <path d="M44 32 L44 42 C52 48 68 48 76 42 L76 32 L60 39 Z" fill="#0b2a6f"/>
+      <path d="M90 25 L90 38" stroke="#d4a93c" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="90" cy="40" r="2.4" fill="#d4a93c"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ============================================================
+     SCREEN 1 – PASSWORD LOGIN
+     ============================================================ -->
+<main id="loginScreen" class="login-screen" hidden>
+  <div class="login-bg" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <form id="loginForm" class="login-card" novalidate autocomplete="off">
+    <div class="login-logo">
+      <span class="gold-line"></span>
+      <svg class="logo-svg" viewBox="0 0 120 108" role="img" aria-label="Muslim Model High School emblem"><use href="#mm-logo"/></svg>
+      <span class="gold-line"></span>
+    </div>
+    <h1>Muslim Model High School</h1>
+    <p class="sub">Enter Password to Access Dashboard</p>
+
+    <div class="pw-field">
+      <i class="fa-solid fa-lock" aria-hidden="true"></i>
+      <span class="sep"></span>
+      <input id="password" type="password" placeholder="Enter Password..." autocomplete="current-password" aria-label="Password" required>
+      <button id="togglePw" type="button" aria-label="Show password" aria-pressed="false"><i class="fa-regular fa-eye-slash"></i></button>
+    </div>
+    <p id="loginError" class="login-error" role="alert" hidden></p>
+
+    <button id="loginBtn" class="btn-login" type="submit"><i class="fa-solid fa-right-to-bracket"></i><span>Login</span></button>
+  </form>
+</main>
+
+<!-- ============================================================
+     SCREEN 2 – DASHBOARD
+     ============================================================ -->
+<div id="app" class="app" hidden>
+
+  <!-- Sidebar -->
+  <aside id="sidebar" class="sidebar" aria-label="Main navigation">
+    <div class="side-brand">
+      <svg class="logo-svg" viewBox="0 0 120 108" aria-hidden="true"><use href="#mm-logo"/></svg>
+      <h2>Muslim Model<br>High School</h2>
+    </div>
+
+    <nav class="nav" id="nav">
+      <button data-view="dashboard" class="active"><i class="ico fa-solid fa-house"></i>Dashboard</button>
+      <button data-view="fees"><i class="ico fa-solid fa-file-invoice-dollar"></i>Fee Records</button>
+      <button data-view="admissions"><i class="ico fa-solid fa-user-plus"></i>Admissions</button>
+      <button data-view="attendance"><i class="ico fa-solid fa-clipboard-check"></i>Attendance</button>
+      <button data-view="leaves"><i class="ico fa-solid fa-calendar-xmark"></i>Leaves</button>
+      <button data-view="appointments"><i class="ico fa-solid fa-handshake"></i>Appointments</button>
+      <button data-view="parents"><i class="ico fa-solid fa-phone-volume"></i>Parent Contact</button>
+      <button data-view="reports"><i class="ico fa-solid fa-chart-column"></i>Reports</button>
+
+      <div class="group" id="settingsGroup">
+        <button id="settingsToggle" aria-expanded="false"><i class="ico fa-solid fa-gear"></i>Settings<i class="chev fa-solid fa-chevron-down"></i></button>
+        <div class="submenu">
+          <button data-view="agent"><i class="ico fa-solid fa-robot"></i>Agent Configuration</button>
+          <button data-view="school"><i class="ico fa-solid fa-school"></i>School Settings</button>
+          <button data-view="notifications"><i class="ico fa-solid fa-bell"></i>Notifications</button>
+        </div>
+      </div>
+    </nav>
+
+    <div class="side-foot">
+      Educate Today...<br>Build a Better Tomorrow
+      <span class="swoosh"></span>
+      <button id="logoutBtn" class="side-logout" type="button"><i class="fa-solid fa-right-from-bracket"></i> Logout</button>
+    </div>
+  </aside>
+  <div id="scrim" class="scrim"></div>
+
+  <!-- Main content -->
+  <div class="content">
+    <header class="topbar">
+      <button id="menuBtn" class="menu-btn" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+      <svg class="top-logo" viewBox="0 0 120 108" aria-hidden="true"><use href="#mm-logo"/></svg>
+      <div class="titles">
+        <h1>Muslim Model High School</h1>
+        <p>Smart School Assistant Dashboard</p>
+      </div>
+      <div class="top-actions">
+        <div class="cal-wrap">
+          <button type="button" class="pill pill-btn" id="calBtn" aria-haspopup="dialog" aria-expanded="false" aria-controls="calPop" title="Open calendar"><i class="fa-regular fa-calendar-days"></i><span id="todayLabel">–</span></button>
+          <div id="calPop" class="cal-pop" role="dialog" aria-label="Calendar" hidden>
+            <div class="cal-head">
+              <button type="button" class="cal-nav" id="calPrev" aria-label="Previous month"><i class="fa-solid fa-chevron-left"></i></button>
+              <b id="calTitle"></b>
+              <button type="button" class="cal-nav" id="calNext" aria-label="Next month"><i class="fa-solid fa-chevron-right"></i></button>
+              <button type="button" class="cal-today" id="calToday">Today</button>
+            </div>
+            <div class="cal-grid" id="calGrid"></div>
+            <div class="cal-legend"><span><i class="d d-apt"></i>Appointments</span><span><i class="d d-leave"></i>Leaves</span><span><i class="d d-att"></i>Attendance</span></div>
+            <div class="cal-day" id="calDay"></div>
+            <button type="button" class="cal-clear" id="calClear" hidden>Show all dates</button>
+          </div>
+        </div>
+        <span class="pill" id="agentPill" title="Result of the last real connection check"><span class="dot"></span><span id="agentPillText">Checking agent…</span></span>
+        <div class="user-menu">
+          <button id="userBtn" class="avatar" aria-haspopup="true" aria-expanded="false" aria-label="Account menu"><i class="fa-regular fa-circle-user"></i><i class="fa-solid fa-chevron-down"></i></button>
+          <div id="userPop" class="menu-pop" hidden>
+            <button id="refreshBtn" type="button"><i class="fa-solid fa-rotate"></i>Refresh data</button>
+            <button id="logoutBtn2" type="button"><i class="fa-solid fa-right-from-bracket"></i>Logout</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div id="banner"></div>
+    <div id="dayBanner" class="day-banner" hidden><i class="fa-regular fa-calendar-check"></i><span id="dayBannerText"></span><button type="button" id="dayClear">Show all dates</button></div>
+
+    <!-- ---------- Dashboard ---------- -->
+    <section class="view" id="view-dashboard">
+      <article class="card" id="dayCard" hidden style="margin-bottom:16px"></article>
+      <div class="stats" id="stats"></div>
+      <div class="grid row1">
+        <article class="card" id="feeCard"></article>
+        <article class="card" id="admCard"></article>
+        <article class="card" id="attCard"></article>
+      </div>
+      <div class="grid row2">
+        <article class="card" id="leaveCard"></article>
+        <article class="card" id="actCard"></article>
+        <article class="card" id="sumCard"></article>
+      </div>
+      <div class="agent-slot"></div>
+    </section>
+
+    <!-- ---------- Fee records ---------- -->
+    <section class="view" id="view-fees" hidden>
+      <div class="view-title"><h2>Fee Records</h2><p>Collected and pending fees from the fee record sheet.</p></div>
+      <div class="kpi-row" id="feeKpis"></div>
+      <div class="tools">
+        <input type="search" id="feeSearch" placeholder="Search student, father, class…" aria-label="Search fee records">
+        <select id="feeFilter" aria-label="Filter by fee status"><option value="">All</option><option value="pending">Pending fees</option><option value="cleared">Cleared</option></select>
+        <span class="count" id="feeCount"></span>
+      </div>
+      <div class="tbl-wrap" id="feeTable"></div>
+    </section>
+
+    <!-- ---------- Admissions ---------- -->
+    <section class="view" id="view-admissions" hidden>
+      <div class="view-title"><h2>Admissions</h2><p>Admission requests received by the school assistant.</p></div>
+      <div class="kpi-row" id="admKpis"></div>
+      <div class="tools">
+        <input type="search" id="admSearch" placeholder="Search admissions…" aria-label="Search admissions">
+        <span class="count" id="admCount"></span>
+      </div>
+      <div class="tbl-wrap" id="admTable"></div>
+    </section>
+
+    <!-- ---------- Attendance ---------- -->
+    <section class="view" id="view-attendance" hidden>
+      <div class="view-title"><h2>Attendance</h2><p>Daily attendance from the attendance sheet.</p></div>
+      <div class="kpi-row" id="attKpis"></div>
+      <article class="card" style="margin-bottom:16px"><div class="card-head"><i class="fa-solid fa-chart-column"></i><h3>Daily attendance (last 7 recorded days)</h3></div><div id="attTrend"></div></article>
+      <div class="tools">
+        <input type="search" id="attSearch" placeholder="Search student…" aria-label="Search attendance">
+        <select id="attDate" aria-label="Attendance date"></select>
+        <select id="attStatus" aria-label="Status"><option value="">All statuses</option><option>Present</option><option>Absent</option><option>Late</option><option>Leave</option></select>
+        <span class="count" id="attCount"></span>
+      </div>
+      <div class="tbl-wrap" id="attTable"></div>
+    </section>
+
+    <!-- ---------- Leaves ---------- -->
+    <section class="view" id="view-leaves" hidden>
+      <div class="view-title"><h2>Leave Records</h2><p>Leave requests submitted by parents through WhatsApp.</p></div>
+      <div class="kpi-row" id="leaveKpis"></div>
+      <div class="tools">
+        <input type="search" id="leaveSearch" placeholder="Search leaves…" aria-label="Search leaves">
+        <select id="leaveStatus" aria-label="Leave status"><option value="">All statuses</option><option>Pending</option><option>Approved</option><option>Rejected</option></select>
+        <span class="count" id="leaveCount"></span>
+      </div>
+      <div class="tbl-wrap" id="leaveTable"></div>
+    </section>
+
+    <!-- ---------- Appointments ---------- -->
+    <section class="view" id="view-appointments" hidden>
+      <div class="view-title"><h2>Appointments</h2><p>Meetings booked by parents through the WhatsApp assistant.</p></div>
+      <div class="kpi-row" id="aptKpis"></div>
+      <div class="tools">
+        <input type="search" id="aptSearch" placeholder="Search parent, person or purpose…" aria-label="Search appointments">
+        <select id="aptType" aria-label="Appointment type"><option value="">All types</option></select>
+        <span class="count" id="aptCount"></span>
+      </div>
+      <div class="tbl-wrap" id="aptTable"></div>
+    </section>
+
+    <!-- ---------- Parent contact ---------- -->
+    <section class="view" id="view-parents" hidden>
+      <div class="view-title"><h2>Parent Contact</h2><p>Conversations between parents and the AI assistant.</p></div>
+      <div class="kpi-row" id="parentKpis"></div>
+      <article class="card" style="margin-bottom:16px"><div class="card-head"><i class="fa-solid fa-clock-rotate-left"></i><h3>Contact history (messages per day)</h3></div><div id="parentTrend"></div></article>
+      <div class="tools">
+        <input type="search" id="parentSearch" placeholder="Search parent, number or message…" aria-label="Search conversations">
+        <span class="count" id="parentCount"></span>
+      </div>
+      <div class="tbl-wrap" id="parentTable"></div>
+    </section>
+
+    <!-- ---------- Reports ---------- -->
+    <section class="view" id="view-reports" hidden>
+      <div class="view-title"><h2>Reports</h2><p>Download the current school data as CSV files (opens in Excel).</p></div>
+      <div class="report-grid" id="reportGrid"></div>
+    </section>
+
+    <!-- ---------- Settings: Agent configuration ---------- -->
+    <section class="view" id="view-agent" hidden>
+      <div class="view-title"><h2>Agent Configuration</h2><p>Live status of the AI school assistant and its data connection.</p></div>
+      <div class="agent-slot"></div>
+      <article class="card">
+        <div class="card-head"><i class="fa-solid fa-shield-halved"></i><h3>How the connection is secured</h3></div>
+        <p style="color:var(--muted)">The webhook address and its access key are stored only in the server configuration file (<b>.env</b>). This page never receives them. "Test Connection" asks the dashboard server to check the AI agent and its data connection, and shows the real result. To change the connection, edit the <b>.env</b> file on the server and restart it.</p>
+      </article>
+    </section>
+
+    <!-- ---------- Settings: School ---------- -->
+    <section class="view" id="view-school" hidden>
+      <div class="view-title"><h2>School Settings</h2><p>Preferences for this browser.</p></div>
+      <article class="card">
+        <div class="setting-row"><div><b>School name</b><small>Shown on the login screen and the dashboard</small></div><span>Muslim Model High School</span></div>
+        <div class="setting-row"><div><b>Automatic refresh</b><small>How often the dashboard reloads data by itself</small></div>
+          <select id="autoRefresh" aria-label="Automatic refresh"><option value="0">Off (manual refresh)</option><option value="300">Every 5 minutes</option><option value="600">Every 10 minutes</option><option value="1800">Every 30 minutes</option></select></div>
+        <div class="setting-row"><div><b>Dates in the sheets</b><small>Day first, for example 31/12/2026</small></div><span>DD/MM/YYYY</span></div>
+      </article>
+    </section>
+
+    <!-- ---------- Settings: Notifications ---------- -->
+    <section class="view" id="view-notifications" hidden>
+      <div class="view-title"><h2>Notifications</h2><p>Things that need the office's attention.</p></div>
+      <article class="card" id="noticeList"></article>
+    </section>
+  </div>
+</div>
+
+<div id="chatModal" class="chat-modal" hidden>
+  <div class="chat-backdrop" data-chat-close></div>
+  <div class="chat-box" role="dialog" aria-modal="true" aria-labelledby="chatTitle">
+    <header class="chat-head">
+      <div class="chat-avatar" id="chatAvatar">P</div>
+      <div class="chat-who"><b id="chatTitle">Parent</b><small id="chatSub"></small></div>
+      <button type="button" class="chat-x" data-chat-close aria-label="Close chat"><i class="fa-solid fa-xmark"></i></button>
+    </header>
+    <div class="chat-body" id="chatBody"></div>
+  </div>
+</div>
+
+<div id="tip" class="tip" role="tooltip"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

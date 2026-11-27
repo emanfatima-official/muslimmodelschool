@@ -1,0 +1,9 @@
+{
+  "name": "mmhs-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Muslim Model High School – School Management Assistant Dashboard",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
